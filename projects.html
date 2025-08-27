@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Your Name</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">Ugorji Bright</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="projects.html" class="nav-link current">Projects</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container page-intro">
+            <h1>My Work</h1>
+            <p>Here's a collection of my projects. Use the filters to see specific categories.</p>
+        </section>
+
+        <section id="project-gallery" class="container">
+            <div class="filter-buttons">
+                <button class="btn filter-btn active" data-filter="all">All</button>
+                <button class="btn filter-btn" data-filter="web">Web Development</button>
+                <button class="btn filter-btn" data-filter="data">Data Science</button>
+            </div>
+
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="web">
+                    <img src="assets/web-dev-1.png" alt="Project 1 Screenshot">
+                    <div class="project-info">
+                        <h3>A Landing Page Website</h3>
+                        <p>A fully responsive landing page site built with modern web technologies.</p>
+                        <a href="https://cgh-eight.vercel.app/" class="btn btn-secondary" target="_blank">Live Demo</a>
+                        <a href="https://github.com/Brightsnich/CGH" class="btn btn-secondary" target="_blank">Source Code</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card" data-category="data">
+                    <img src="assets/data-analysis.png" alt="Project 2 Screenshot">
+                    <div class="project-info">
+                        <h3>A-B Testing</h3>
+                        <p>An in-depth A-B testing project on post timing and article engagement using Python, Pandas, and data visualization libraries.</p>
+                        <a href="https://github.com/Brightsnich/new_a-b_test" class="btn btn-secondary" target="_blank">View on GitHub</a>
+                        <!-- <a href="https://github.com/Brightsnich/new_a-b_test" class="btn btn-secondary" target="_blank">Source Code</a> -->
+                    </div>
+                </div>
+                <!-- Add more project cards here -->
+                 <div class="project-card" data-category="web">
+                    <img src="assets/web-dev-2.png" alt="Project 3 Screenshot">
+                    <div class="project-info">
+                        <h3>Portfolio Template</h3>
+                        <p>A personal portfolio website template for developers.</p>
+                        <a href="https://bright-s-portfolio.vercel.app/" class="btn btn-secondary" target="_blank">Live Demo</a>
+                        <a href="https://github.com/Brightsnich/Bright-s-Portfolio" class="btn btn-secondary" target="_blank">Source Code</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; <span id="current-year"></span> Ugorji Bright. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
